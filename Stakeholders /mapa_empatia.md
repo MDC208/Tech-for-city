@@ -41,7 +41,7 @@ Durant l'any es gasten molts litres d'aigua inútilment perquè el sistema de re
 
 | Camp | Descripció |
 |---|---|
-| Descripció del perfil | Informàtics i tècnics municipals que gestionen les xarxes, les dades i els sistemes digitals de l'Ajuntament (Smart City). |
+| Descripció del perfil | Informàtics i tècnics municipals que gestionen les xarxes, les dades i els sistemes digitals de l'Ajuntament . |
 | Com els afecta el problema | La falta de sensors impedeix tenir dades en temps real i obliga a treballar amb sistemes antics que no es comuniquen entre ells. |
 | Necessitats | Sensors compatibles amb la xarxa municipal, bona connexió als parcs i un panell de control segur i fàcil de mantenir. |
 | Frustracions / pors | Instal·lar dispositius que fallin sovint per la intempèrie, problemes de cobertura o falta de suport tècnic dels fabricants. |
