@@ -1,1 +1,16 @@
-# Conclusions
+# *Conclusions*
+
+La gestió del reg en els parcs públics actualment és minima i té coses a millorar. 
+
+Ho podem dividir en tres aspectes : 
+- Reg i sensors :
+    - No tenim dades en temps real per saber si les plantes necessiten aigua.
+    - Es rega de més quan hi ha pluges i es desaprofiten recursos.
+      
+- Aigua i plantes :
+    - En molts casos es fa servir aigua potable .
+    - Manca de recollida d'aigua de pluja .
+    - Plantes que demanen molta aigua com la gespa .
+
+- Antiguitat i manteniment :
+    - Canonades amb fuites d'aigua 
