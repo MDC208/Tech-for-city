@@ -16,4 +16,4 @@ Ho podem dividir en tres aspectes :
     - Canonades amb fuites d'aigua i sistemes de reg antics i en mal estat.
     - Poc pressupost de l'ajuntament per a invertir en millors sistemes de reg , sistemes de recollides d'aigua de pluges o plantació de plantes desertiques.
  
-En resum , els sistemes de reg 
+En resum , els sistemes de reg tenen molts aspectes a millorar i per sort tenim diferentes solucions per a aplicar i amb l'implicació de l'ajuntament es podria fer una inversió a llarg termini. 
